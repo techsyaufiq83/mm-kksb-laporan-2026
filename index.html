@@ -28,7 +28,7 @@ canvas#fx{position:fixed;inset:0;z-index:-1;pointer-events:none}
 header{position:sticky;top:0;z-index:20;background:rgba(5,7,15,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:Orbitron;font-weight:800;font-size:15px;letter-spacing:.04em}
-.brand img{height:34px;background:#fff;border-radius:6px;padding:3px}
+.brand img{height:34px;background:#fff;border-radius:6px;padding:3px}.brand img.mm{height:44px;background:none;padding:0;filter:drop-shadow(0 0 8px rgba(255,59,92,.45))}
 nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 nav a{flex:none;color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px}
 nav a:hover,nav a.on{color:var(--cy);background:rgba(0,229,255,.08);text-shadow:var(--glow)}
@@ -41,6 +41,7 @@ nav a:hover,nav a.on{color:var(--cy);background:rgba(0,229,255,.08);text-shadow:
 .tag{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:99px;padding:6px 14px;color:var(--cy);font-size:14px;background:rgba(0,229,255,.06)}
 .tag i{width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:var(--glow);animation:pulse 1.8s infinite}
 @keyframes pulse{50%{opacity:.25}}
+.herologo{display:block;width:min(240px,55%);height:auto;margin-bottom:22px;filter:drop-shadow(0 0 22px rgba(255,59,92,.35))}
 .hero h1{font-size:clamp(34px,5.4vw,58px);margin:18px 0 12px;background:linear-gradient(90deg,#fff,var(--cy) 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.lead{font-size:18px;color:var(--mute);max-width:56ch;margin:0 0 26px}
 .kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -119,7 +120,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:40px 0 30px;back
 footer .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 footer small{color:var(--mute)}
 .logos{display:flex;gap:12px;align-items:center}
-.logos img{height:48px;background:#fff;border-radius:8px;padding:4px}
+.logos img{height:48px;background:#fff;border-radius:8px;padding:4px}.logos img.mm{height:72px;background:none;padding:0}
 
 /* lightbox */
 dialog{border:1px solid var(--cy);border-radius:16px;padding:0;background:#000;max-width:min(94vw,1100px);box-shadow:var(--glow);color:var(--ink)}
@@ -138,7 +139,7 @@ dialog button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid
 
 <header>
  <div class="wrap">
-  <a class="brand" href="#utama"><img src="img/image2.png" alt="Kolej Komuniti Sabak Bernam">MM KKSB</a>
+  <a class="brand" href="#utama"><img class="mm" src="img/logo-mm.png" alt="Logo Maker Market POLYCC"><img src="img/image2.png" alt="Kolej Komuniti Sabak Bernam"></a>
   <nav id="nav">
    <a href="#maklumat">Maklumat Asas</a>
    <a href="#aktiviti">Penggunaan &amp; Aktiviti</a>
@@ -153,6 +154,7 @@ dialog button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid
 <section class="hero" id="utama">
  <div class="wrap">
   <div>
+   <img class="herologo" src="img/logo-mm.png" alt="Logo Maker Market Kolej Komuniti Sabak Bernam, POLYCC">
    <span class="tag"><i></i>Laporan Ruang Pembelajaran Termaju POLYCC · 2026</span>
    <h1>Maker Market KKSB</h1>
    <p class="lead">Ruang pembuat (makerspace) Kolej Komuniti Sabak Bernam untuk inovasi, latihan dan keusahawanan. Di sini idea direka, diprototaip dan dihasilkan menggunakan pemotong laser, pencetak 3D, pencetak UV dan peralatan pertukangan.</p>
@@ -239,7 +241,7 @@ dialog button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid
 
 <footer id="hubungi">
  <div class="wrap grid">
-  <div><div class="logos"><img src="img/image2.png" alt="Kolej Komuniti Sabak Bernam"><img src="img/image1.png" alt="POLYCC Maker Market"></div><p><small>Maker Market Kolej Komuniti Sabak Bernam · Laporan Ruang Pembelajaran Termaju 2026</small></p></div>
+  <div><div class="logos"><img src="img/image2.png" alt="Kolej Komuniti Sabak Bernam"><img class="mm" src="img/logo-mm.png" alt="Logo Maker Market POLYCC"></div><p><small>Maker Market Kolej Komuniti Sabak Bernam · Laporan Ruang Pembelajaran Termaju 2026</small></p></div>
   <div><h3>Alamat</h3><p>Kolej Komuniti Sabak Bernam<br>Jalan Raja Chulan<br>45200 Sabak Bernam, Selangor</p></div>
   <div><h3>Hubungi</h3><p>Telefon: <a href="tel:+60332163235">03-3216 3235</a><br>E-mel: <a href="mailto:mmkksabak@gmail.com">mmkksabak@gmail.com</a><br>Isnin hingga Jumaat, 9.00 pg – 5.00 ptg</p></div>
  </div>
