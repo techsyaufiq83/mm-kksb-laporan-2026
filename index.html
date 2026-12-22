@@ -401,7 +401,7 @@ document.querySelector('#rekod tbody').innerHTML = rekod.map(([n],i)=>`<tr><td>$
 
 const tc = [
  ['doc','Tatacara / SOP / panduan penggunaan ruang', '<b style="color:var(--cy)">Tersedia.</b> SOP Penggunaan Ruang dan Peralatan Maker Market KKSB. <a href="#sop">Baca SOP</a>'],
- ['user','Pegawai atau unit bertanggungjawab', 'Pengurusan Maker Market, Kolej Komuniti Sabak Bernam'],
+ ['user','Pegawai bertanggungjawab', '<ul class="dot" style="margin-top:4px"><li>Muhamad Hanif bin Ibrahim</li><li>Razizan bin Samad</li></ul>'],
  ['gear','Tatacara pengurusan penyelenggaraan', todo('status dan pautan dokumen penyelenggaraan')]
 ];
 document.getElementById('tc').innerHTML = tc.map(([i,t,v])=>`<div class="pan tc"><span class="ico">${ic[i]}</span><div><h3>${t}</h3><p style="margin:0">${v}</p></div></div>`).join('');
