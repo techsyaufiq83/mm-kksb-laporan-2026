@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset=".6" stop-color="#9b6bff"/>
+      <stop offset="1" stop-color="#ff4fd8"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- circuit traces from chip -->
+  <g stroke="url(#g)" stroke-width="3" filter="url(#glow)">
+    <path d="M700 420H520L460 360H260"/><path d="M700 460H480L420 520H180"/>
+    <path d="M700 540H560L500 600H300L260 640"/><path d="M700 580H600L560 620V760H420"/>
+    <path d="M900 420H1080L1140 360H1360"/><path d="M900 460H1120L1180 520H1440"/>
+    <path d="M900 540H1040L1100 600H1300L1340 640"/><path d="M900 580H1000L1040 620V760H1180"/>
+    <path d="M740 380V240L680 180V80"/><path d="M800 380V120"/><path d="M860 380V240L920 180V80"/>
+    <path d="M740 620V760L680 820V920"/><path d="M800 620V880"/><path d="M860 620V760L920 820V920"/>
+  </g>
+  <g fill="#00e5ff" filter="url(#glow)">
+    <circle cx="260" cy="360" r="9"/><circle cx="180" cy="520" r="9"/><circle cx="260" cy="640" r="9"/><circle cx="420" cy="760" r="9"/>
+    <circle cx="680" cy="80" r="9"/><circle cx="800" cy="120" r="9"/><circle cx="680" cy="920" r="9"/>
+  </g>
+  <g fill="#ff4fd8" filter="url(#glow)">
+    <circle cx="1360" cy="360" r="9"/><circle cx="1440" cy="520" r="9"/><circle cx="1340" cy="640" r="9"/><circle cx="1180" cy="760" r="9"/>
+    <circle cx="920" cy="80" r="9"/><circle cx="800" cy="880" r="9"/><circle cx="920" cy="920" r="9"/>
+  </g>
+
+  <!-- processor chip -->
+  <g filter="url(#glow)">
+    <rect x="700" y="380" width="200" height="240" rx="22" stroke="url(#g)" stroke-width="5"/>
+    <rect x="730" y="410" width="140" height="180" rx="12" stroke="#00e5ff" stroke-width="2" stroke-dasharray="8 8"/>
+    <text x="800" y="522" text-anchor="middle" font-family="Orbitron,Arial,sans-serif" font-size="64" font-weight="800" fill="url(#g)">AI</text>
+  </g>
+  <g stroke="#00e5ff" stroke-width="4">
+    <path d="M690 400h-18M690 440h-18M690 480h-18M690 520h-18M690 560h-18M690 600h-18"/>
+    <path d="M910 400h18M910 440h18M910 480h18M910 520h18M910 560h18M910 600h18"/>
+  </g>
+
+  <!-- neural network, left -->
+  <g stroke="#9b6bff" stroke-width="1.6" opacity=".9">
+    <path d="M80 140L200 90M80 140L200 200M80 140L200 300M80 260L200 90M80 260L200 200M80 260L200 300M200 90L330 150M200 200L330 150M200 300L330 150M200 200L330 260M200 300L330 260M200 90L330 260"/>
+  </g>
+  <g fill="#9b6bff" filter="url(#glow)">
+    <circle cx="80" cy="140" r="10"/><circle cx="80" cy="260" r="10"/>
+    <circle cx="200" cy="90" r="10"/><circle cx="200" cy="200" r="10"/><circle cx="200" cy="300" r="10"/>
+    <circle cx="330" cy="150" r="10"/><circle cx="330" cy="260" r="10"/>
+  </g>
+
+  <!-- neural network, right bottom -->
+  <g stroke="#00e5ff" stroke-width="1.6" opacity=".9">
+    <path d="M1260 820L1380 760M1260 820L1380 880M1260 940L1380 760M1260 940L1380 880M1380 760L1510 820M1380 880L1510 820M1380 760L1510 940M1380 880L1510 940"/>
+  </g>
+  <g fill="#00e5ff" filter="url(#glow)">
+    <circle cx="1260" cy="820" r="10"/><circle cx="1260" cy="940" r="10"/>
+    <circle cx="1380" cy="760" r="10"/><circle cx="1380" cy="880" r="10"/>
+    <circle cx="1510" cy="820" r="10"/><circle cx="1510" cy="940" r="10"/>
+  </g>
+
+  <!-- brain outline, top right -->
+  <g stroke="url(#g)" stroke-width="3" filter="url(#glow)">
+    <path d="M1330 90c-40-30-110-10-115 45c-45 5-65 60-35 95c-20 40 15 90 60 85c15 40 80 45 100 10"/>
+    <path d="M1330 90c40-30 110-10 115 45c45 5 65 60 35 95c20 40-15 90-60 85c-15 40-80 45-100 10"/>
+    <path d="M1330 90V315M1270 150c25 10 40 30 40 55M1390 150c-25 10-40 30-40 55M1255 240c30 0 50 15 60 35M1405 240c-30 0-50 15-60 35"/>
+  </g>
+</svg>

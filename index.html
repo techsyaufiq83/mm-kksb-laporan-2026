@@ -9,13 +9,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Exo+2:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#05070f;--bg2:#0a1020;--panel:rgba(18,30,58,.55);--line:rgba(0,229,255,.22);--ink:#e8f1ff;--mute:#aec0dc;--cy:#00e5ff;--or:#ff8a1f;--rd:#ff3b5c;--glow:0 0 18px rgba(0,229,255,.45)}
+:root{color-scheme:dark;--bg:#05070f;--bg2:#0a1020;--panel:rgba(18,30,58,.55);--line:rgba(0,229,255,.22);--ink:#e8f1ff;--mute:#aec0dc;--cy:#00e5ff;--or:#ff8a1f;--rd:#ff3b5c;--vi:#9b6bff;--pk:#ff4fd8;--glow:0 0 18px rgba(0,229,255,.45)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "Exo 2",system-ui,sans-serif;overflow-x:clip}
 body::before{content:"";position:fixed;inset:0;z-index:-2;background:
  radial-gradient(60% 50% at 80% 0%,rgba(0,229,255,.16),transparent 70%),
- radial-gradient(50% 40% at 0% 60%,rgba(255,138,31,.10),transparent 70%),var(--bg)}
+ radial-gradient(50% 40% at 0% 60%,rgba(155,107,255,.14),transparent 70%),radial-gradient(40% 30% at 100% 90%,rgba(255,79,216,.08),transparent 70%),var(--bg)}
 body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;
  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
  background-size:56px 56px;mask-image:linear-gradient(to bottom,#000 0%,transparent 75%)}
@@ -23,6 +23,8 @@ a{color:var(--cy)}
 h1,h2,h3{font-family:Orbitron,sans-serif;line-height:1.08;margin:0}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 canvas#fx{position:fixed;inset:0;z-index:-1;pointer-events:none}
+/* gambar latar AI: ubah --ai untuk kelegapan (0.1 = 10%) */
+.aibg{--ai:.1;position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(img/ai-bg.svg) center/cover no-repeat;opacity:var(--ai)}
 
 /* nav */
 header{position:sticky;top:0;z-index:20;background:rgba(5,7,15,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
@@ -42,7 +44,10 @@ nav a:hover,nav a.on{color:var(--cy);background:rgba(0,229,255,.08);text-shadow:
 .tag i{width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:var(--glow);animation:pulse 1.8s infinite}
 @keyframes pulse{50%{opacity:.25}}
 .herologo{display:block;width:min(240px,55%);height:auto;margin-bottom:22px;filter:drop-shadow(0 0 22px rgba(255,59,92,.35))}
-.hero h1{font-size:clamp(40px,6vw,68px);margin:18px 0 12px;background:linear-gradient(90deg,#fff,var(--cy) 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{font-size:clamp(40px,6vw,68px);margin:18px 0 12px;background:linear-gradient(90deg,#fff 0%,var(--cy) 45%,var(--vi) 80%,var(--pk));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.typed{font:500 17px/1.4 ui-monospace,Consolas,monospace;color:var(--cy);margin:0 0 18px;min-height:1.4em}
+.typed::after{content:"▌";animation:pulse 1s steps(1) infinite;margin-left:2px}
 .hero p.lead{font-size:20px;color:var(--mute);max-width:56ch;margin:0 0 26px}
 .kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 @media(max-width:520px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -63,7 +68,7 @@ nav a:hover,nav a.on{color:var(--cy);background:rgba(0,229,255,.08);text-shadow:
 /* sections */
 section{padding:56px 0}
 .sh{display:flex;align-items:center;gap:16px;margin-bottom:28px;flex-wrap:wrap}
-.num{font:800 26px Orbitron;color:var(--bg);background:linear-gradient(135deg,var(--cy),#4d8bff);padding:8px 14px;border-radius:10px;box-shadow:var(--glow)}
+.num{font:800 26px Orbitron;color:var(--bg);background:linear-gradient(135deg,var(--cy),var(--vi));padding:8px 14px;border-radius:10px;box-shadow:var(--glow)}
 .sh h2{font-size:clamp(26px,3.8vw,42px)}
 .sh p{flex-basis:100%;color:var(--mute);margin:0;font-size:19px}
 .grid{display:grid;gap:16px}
@@ -71,7 +76,11 @@ section{padding:56px 0}
 @media(max-width:900px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.g3,.g2{grid-template-columns:minmax(0,1fr)}}
 .pan{border:1px solid var(--line);border-radius:18px;background:var(--panel);backdrop-filter:blur(8px);padding:22px;position:relative;overflow:hidden}
-.pan::before{content:"";position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(90deg,transparent,var(--cy),transparent)}
+.pan::before{content:"";position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(90deg,transparent,var(--cy),var(--vi),transparent)}
+.pan::after{content:"";position:absolute;inset:6px;pointer-events:none;background:
+ linear-gradient(var(--cy),var(--cy)) top left/18px 2px,linear-gradient(var(--cy),var(--cy)) top left/2px 18px,
+ linear-gradient(var(--vi),var(--vi)) bottom right/18px 2px,linear-gradient(var(--vi),var(--vi)) bottom right/2px 18px;background-repeat:no-repeat;opacity:.8}
+.pan{transition:box-shadow .3s,border-color .3s}.pan:hover{border-color:rgba(155,107,255,.55);box-shadow:0 0 0 1px rgba(155,107,255,.25),0 0 30px rgba(0,229,255,.15)}
 .info{display:flex;gap:14px;align-items:center}
 .ico{flex:none;width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(0,229,255,.1);border:1px solid var(--line);color:var(--cy)}
 .ico svg{width:24px;height:24px}
@@ -136,6 +145,7 @@ dialog button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid
 </style>
 </head>
 <body>
+<div class="aibg" aria-hidden="true"></div>
 <canvas id="fx"></canvas>
 
 <header>
@@ -157,6 +167,7 @@ dialog button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid
   <div>
    <img class="herologo" src="img/logo-mm.png" alt="Logo Maker Market Kolej Komuniti Sabak Bernam, POLYCC">
    <span class="tag"><i></i>Laporan Ruang Pembelajaran Termaju POLYCC · 2026</span>
+   <p class="typed" id="typed" aria-label="Inovasi, prototaip, keusahawanan"></p>
    <h1>Maker Market KKSB</h1>
    <p class="lead">Ruang pembuat (makerspace) Kolej Komuniti Sabak Bernam untuk inovasi, latihan dan keusahawanan. Di sini idea direka, diprototaip dan dihasilkan menggunakan pemotong laser, pencetak 3D, pencetak UV dan peralatan pertukangan.</p>
    <div class="kpi">
@@ -381,20 +392,35 @@ const links = [...document.querySelectorAll('#nav a')];
 const so = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting) links.forEach(a=>a.classList.toggle('on', a.hash=='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
 document.querySelectorAll('section[id],footer[id]').forEach(s=>so.observe(s));
 
-/* particle network background */
+/* AI neural network background */
 const cv = document.getElementById('fx'), cx = cv.getContext('2d');
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
- let W,H,P=[];
- const size = ()=>{W=cv.width=innerWidth;H=cv.height=innerHeight;P=Array.from({length:Math.min(70,Math.floor(W*H/18000))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3}))};
+const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tw = document.getElementById('typed'), lines = ['> memproses data ruang pembelajaran 2026…','> inovasi · prototaip · keusahawanan','> status: Maker Market KKSB aktif'];
+if(rm){ tw.textContent = lines[2]; } else {
+ let li=0,ci=0,del=false;
+ const tick=()=>{const L=lines[li];tw.textContent=L.slice(0,ci);
+  if(!del&&ci<L.length){ci++;setTimeout(tick,45)} else if(!del){del=true;setTimeout(tick,1600)}
+  else if(ci>0){ci--;setTimeout(tick,18)} else {del=false;li=(li+1)%lines.length;setTimeout(tick,300)}};
+ tick();
+}
+if(!rm){
+ let W,H,P=[],pulses=[];
+ const size = ()=>{W=cv.width=innerWidth;H=cv.height=innerHeight;P=Array.from({length:Math.min(80,Math.floor(W*H/15000))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.6+1,h:Math.random()<.5}))};
  addEventListener('resize', size); size();
- const step = ()=>{
+ const step = t =>{
   cx.clearRect(0,0,W,H);
   for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;}
-  for(let i=0;i<P.length;i++){const a=P[i];cx.fillStyle='rgba(0,229,255,.7)';cx.fillRect(a.x-1,a.y-1,2,2);
-   for(let j=i+1;j<P.length;j++){const b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){cx.strokeStyle=`rgba(0,229,255,${.18*(1-d/130)})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke();}}}
+  const links=[];
+  for(let i=0;i<P.length;i++){const a=P[i];
+   for(let j=i+1;j<P.length;j++){const b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+    if(d<140){links.push([a,b]);const g=cx.createLinearGradient(a.x,a.y,b.x,b.y);const o=.22*(1-d/140);g.addColorStop(0,`rgba(0,229,255,${o})`);g.addColorStop(1,`rgba(155,107,255,${o})`);cx.strokeStyle=g;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke();}}}
+  if(links.length&&pulses.length<14&&Math.random()<.15){const[a,b]=links[Math.floor(Math.random()*links.length)];pulses.push({a,b,k:0})}
+  pulses=pulses.filter(q=>(q.k+=.02)<1);
+  for(const q of pulses){const x=q.a.x+(q.b.x-q.a.x)*q.k,y=q.a.y+(q.b.y-q.a.y)*q.k;cx.fillStyle='rgba(255,79,216,.9)';cx.shadowColor='#ff4fd8';cx.shadowBlur=10;cx.beginPath();cx.arc(x,y,2,0,7);cx.fill();cx.shadowBlur=0;}
+  for(const p of P){const s=1+.35*Math.sin(t/600+p.x);cx.fillStyle=p.h?'rgba(0,229,255,.85)':'rgba(155,107,255,.85)';cx.beginPath();cx.arc(p.x,p.y,p.r*s,0,7);cx.fill();}
   requestAnimationFrame(step);
  };
- step();
+ requestAnimationFrame(step);
 }
 }
 </script>
