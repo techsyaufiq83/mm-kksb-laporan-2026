@@ -219,8 +219,9 @@ dialog button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid
 
   <div class="pan rv" style="margin-top:16px">
    <h3>Rekod aktiviti (Kaedah 2)</h3>
-   <p class="sub">Senarai aktiviti Maker Market sepanjang 2026. Tanda – bermaksud tarikh atau bilangan peserta tiada dalam rekod.</p>
-   <div class="scroll"><table class="stack" id="rekod"><thead><tr><th>Bil</th><th>Tarikh</th><th>Nama aktiviti</th><th>Bil. peserta</th><th>Ringkasan aktiviti</th></tr></thead><tbody></tbody></table></div>
+   <p class="sub">Senarai aktiviti Maker Market sepanjang 2026. Butiran penuh dan gambar ada dalam laporan aktiviti di bawah.</p>
+   <div class="scroll"><table id="rekod"><thead><tr><th>Bil</th><th>Nama aktiviti</th></tr></thead><tbody></tbody></table></div>
+   <div class="row"><a class="btn o" href="fail/Laporan-MM-KKSB-2026.pptx" download>Muat turun laporan aktiviti (PowerPoint, 12 MB)</a></div>
   </div>
  </div>
 </section>
@@ -357,7 +358,7 @@ const rekod = [
  ['Program inkubator keusahawanan','Penghasilan produk tempahan oleh peserta inkubator.'],
  ['Pembangunan produk inovasi','Phone Timer Box, Fun Algebra dan EZ Belah Plaket.']
 ];
-document.querySelector('#rekod tbody').innerHTML = rekod.map(([n,r,d],i)=>`<tr><td>${i+1}</td><td>${d||'–'}</td><td>${n}</td><td>–</td><td>${r}</td></tr>`).join('');
+document.querySelector('#rekod tbody').innerHTML = rekod.map(([n],i)=>`<tr><td>${i+1}</td><td>${n}</td></tr>`).join('');
 
 const tc = [
  ['doc','Tatacara / SOP / panduan penggunaan ruang', todo('status dan pautan dokumen SOP')],
