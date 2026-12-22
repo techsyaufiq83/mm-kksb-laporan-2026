@@ -124,6 +124,15 @@ td:first-child{color:var(--cy);font-family:Orbitron;font-size:16px;font-weight:7
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font:500 13px "Exo 2"}}
 
 .jadual td:first-child{font:700 16px Orbitron;width:7em}.jadual tr:hover td{background:rgba(0,229,255,.05)}
+.sop details{border:1px solid var(--line);border-radius:12px;margin-top:10px;background:rgba(5,7,15,.35)}
+.sop summary{cursor:pointer;padding:14px 18px;font:700 17px Orbitron;color:#fff;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.sop summary::-webkit-details-marker{display:none}
+.sop summary::after{content:"+";color:var(--cy);font-size:22px;line-height:1}
+.sop details[open] summary::after{content:"–"}
+.sop details[open]{border-color:rgba(155,107,255,.5);box-shadow:0 0 18px rgba(0,229,255,.12)}
+.sop details>p,.sop details>ol{margin:0;padding:0 18px 14px 18px}
+.sop ol{padding-left:40px!important}.sop li{padding:4px 0}
+.sop summary:focus-visible{outline:2px solid var(--or);outline-offset:2px}
 /* tatacara */
 .tc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start}
 
@@ -244,6 +253,22 @@ dialog button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid
  <div class="wrap">
   <div class="sh rv"><span class="num">03</span><h2>Tatacara penggunaan &amp; penyelenggaraan</h2><p>Status dokumen rujukan dan pihak yang bertanggungjawab.</p></div>
   <div class="grid g3 rv" id="tc"></div>
+  <div class="pan rv" id="sop" style="margin-top:16px">
+   <span class="chip">Dokumen rujukan</span>
+   <h3>Prosedur Operasi Standard (SOP): Penggunaan Ruang dan Peralatan Maker Market KKSB</h3>
+   <p class="sub">Dikeluarkan oleh Pengurusan Maker Market, Kolej Komuniti Sabak Bernam. Klik setiap bahagian untuk membaca.</p>
+   <div class="sop">
+    <details open><summary>1.0 Tujuan</summary><p>SOP ini disediakan sebagai panduan kepada semua staf dan pelajar Kolej Komuniti Sabak Bernam (KKSB) bagi memastikan penggunaan ruang dan peralatan Maker Market dilaksanakan secara teratur, selamat, bertanggungjawab dan mengikut peraturan yang ditetapkan.</p></details>
+    <details open><summary>2.0 Skop</summary><p>SOP ini terpakai kepada semua staf, pelajar serta pihak yang mendapat kebenaran menggunakan ruang dan peralatan Maker Market KKSB bagi tujuan pengajaran dan pembelajaran, latihan, projek, aktiviti kreatif, inovasi, program rasmi dan aktiviti lain yang diluluskan.</p></details>
+    <details><summary>3.1 Permohonan oleh staf</summary><ol><li>Staf hendaklah membuat permohonan penggunaan ruang atau peralatan Maker Market sekurang-kurangnya 3 hari sebelum tarikh penggunaan.</li><li>Permohonan hendaklah dibuat melalui borang tempahan dalam talian yang disediakan.</li><li>Pemohon hendaklah menyatakan maklumat penggunaan seperti tarikh, masa, tujuan penggunaan serta ruang atau peralatan yang diperlukan.</li><li>Status permohonan sama ada berjaya atau tidak berjaya akan dimaklumkan melalui e-mel pemohon.</li><li>Staf hanya dibenarkan menggunakan ruang atau peralatan selepas mendapat kelulusan permohonan.</li></ol></details>
+    <details><summary>3.2 Permohonan oleh pelajar</summary><ol><li>Permohonan penggunaan ruang atau peralatan Maker Market oleh pelajar mestilah dibuat melalui Pensyarah atau Pegawai Pengiring.</li><li>Permohonan hendaklah dibuat sekurang-kurangnya 7 hari sebelum tarikh penggunaan.</li><li>Pensyarah atau Pegawai Pengiring bertanggungjawab mengemukakan permohonan bagi pihak pelajar.</li><li>Status permohonan sama ada berjaya atau tidak berjaya akan dimaklumkan melalui e-mel pemohon.</li><li>Pelajar hanya dibenarkan menggunakan ruang atau peralatan selepas mendapat kelulusan.</li><li>Pensyarah atau Pegawai Pengiring wajib berada bersama-sama pelajar sepanjang tempoh penggunaan ruang atau peralatan Maker Market.</li></ol></details>
+    <details><summary>4.0 Peraturan penggunaan ruang dan peralatan</summary><p>Semua pengguna hendaklah mematuhi peraturan berikut:</p><ol><li>Menggunakan ruang dan peralatan Maker Market berdasarkan tujuan permohonan yang telah diluluskan.</li><li>Mematuhi masa penggunaan yang telah ditetapkan dalam tempahan.</li><li>Menjaga kebersihan dan kekemasan ruang sebelum, semasa dan selepas penggunaan.</li><li>Menggunakan peralatan dengan cermat dan mengikut kaedah pengendalian yang betul.</li><li>Tidak membawa keluar sebarang peralatan atau kelengkapan Maker Market tanpa kebenaran.</li><li>Tidak mengubah kedudukan, pemasangan atau konfigurasi peralatan tanpa kebenaran pihak pengurusan Maker Market.</li><li>Tidak melakukan sebarang aktiviti yang boleh membahayakan pengguna, merosakkan peralatan atau menjejaskan kemudahan Maker Market.</li><li>Melaporkan sebarang kerosakan, kehilangan atau masalah peralatan kepada pihak pengurusan Maker Market dengan segera.</li></ol></details>
+    <details><summary>5.0 Tanggungjawab pengguna</summary><ol><li>Pemohon bertanggungjawab sepenuhnya terhadap kebersihan, keselamatan, kerosakan atau kehilangan ruang dan peralatan Maker Market sepanjang tempoh penggunaan.</li><li>Pemohon hendaklah memastikan semua pengguna mematuhi peraturan keselamatan yang ditetapkan.</li><li>Bagi penggunaan oleh pelajar, Pensyarah atau Pegawai Pengiring bertanggungjawab memantau dan memastikan pelajar menggunakan kemudahan dengan betul.</li><li>Sebarang kerosakan atau kehilangan hendaklah dimaklumkan kepada pihak pengurusan Maker Market untuk tindakan selanjutnya.</li></ol></details>
+    <details><summary>6.0 Prosedur selepas penggunaan</summary><p>Sebelum meninggalkan Maker Market, semua pengguna wajib memastikan perkara berikut:</p><ol><li>Semua peralatan yang digunakan telah dimatikan dan disimpan di tempat asal.</li><li>Semua suis lampu, kipas, penyaman udara (AC) dan suis peralatan telah ditutup.</li><li>Meja kerja, kerusi dan ruang penggunaan berada dalam keadaan bersih dan kemas.</li><li>Semua bahan, peralatan dan sisa kerja telah dikemas serta dibuang di tempat yang sepatutnya.</li><li>Tiada barang peribadi atau bahan kerja yang tertinggal.</li><li>Sebarang kerosakan atau kehilangan telah dilaporkan kepada pihak pengurusan Maker Market.</li></ol></details>
+    <details><summary>7.0 Pematuhan SOP</summary><ol><li>Semua staf dan pelajar hendaklah mematuhi SOP ini sepanjang menggunakan ruang dan peralatan Maker Market.</li><li>Pihak pengurusan Maker Market berhak memantau penggunaan ruang dan peralatan bagi memastikan pematuhan terhadap peraturan yang ditetapkan.</li><li>Kebenaran penggunaan boleh ditarik balik sekiranya pengguna gagal mematuhi syarat dan peraturan yang ditetapkan.</li><li>Sebarang permohonan khas atau pengecualian daripada SOP ini hendaklah mendapat kebenaran pihak pengurusan Maker Market.</li></ol></details>
+    <details><summary>8.0 Penutup</summary><p>Kerjasama semua staf dan pelajar amatlah diharapkan bagi memastikan Maker Market KKSB sentiasa berada dalam keadaan bersih, selamat, teratur dan kondusif untuk aktiviti pengajaran dan pembelajaran, inovasi serta pembangunan kreativiti warga kolej.</p></details>
+   </div>
+  </div>
   <div class="pan rv" style="margin-top:16px">
    <h3>Tempahan ruang dan fasiliti</h3>
    <p class="sub">Tempahan dibuat melalui borang dalam talian. Tempahan oleh pelajar KKSB mestilah melalui pensyarah atau penyelia sahaja. Waktu operasi: Isnin hingga Jumaat, 9.00 pagi hingga 5.00 petang.</p>
@@ -375,8 +400,8 @@ const rekod = [
 document.querySelector('#rekod tbody').innerHTML = rekod.map(([n],i)=>`<tr><td>${i+1}</td><td>${n}</td></tr>`).join('');
 
 const tc = [
- ['doc','Tatacara / SOP / panduan penggunaan ruang', todo('status dan pautan dokumen SOP')],
- ['user','Pegawai atau unit bertanggungjawab', todo('nama pegawai atau unit')],
+ ['doc','Tatacara / SOP / panduan penggunaan ruang', '<b style="color:var(--cy)">Tersedia.</b> SOP Penggunaan Ruang dan Peralatan Maker Market KKSB. <a href="#sop">Baca SOP</a>'],
+ ['user','Pegawai atau unit bertanggungjawab', 'Pengurusan Maker Market, Kolej Komuniti Sabak Bernam'],
  ['gear','Tatacara pengurusan penyelenggaraan', todo('status dan pautan dokumen penyelenggaraan')]
 ];
 document.getElementById('tc').innerHTML = tc.map(([i,t,v])=>`<div class="pan tc"><span class="ico">${ic[i]}</span><div><h3>${t}</h3><p style="margin:0">${v}</p></div></div>`).join('');
