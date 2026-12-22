@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laporan Maker Market KKSB 2026</title>
+<meta name="claude:search" content="Laporan Ruang Pembelajaran Termaju bagi Maker Market, Kolej Komuniti Sabak Bernam, tempoh 2026. Laman bertema futuristik gelap dengan grid neon biru siber dan oren, memaparkan maklumat asas ruang, rekod aktiviti bergambar, tatacara penggunaan dan platform penyebarluasan. Serupa laman laporan makerspace atau fab lab.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Exo+2:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#05070f;--bg2:#0a1020;--panel:rgba(18,30,58,.55);--line:rgba(0,229,255,.22);--ink:#e8f1ff;--mute:#9fb3d1;--cy:#00e5ff;--or:#ff8a1f;--rd:#ff3b5c;--glow:0 0 18px rgba(0,229,255,.45)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Exo 2",system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:
+ radial-gradient(60% 50% at 80% 0%,rgba(0,229,255,.16),transparent 70%),
+ radial-gradient(50% 40% at 0% 60%,rgba(255,138,31,.10),transparent 70%),var(--bg)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;
+ background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+ background-size:56px 56px;mask-image:linear-gradient(to bottom,#000 0%,transparent 75%)}
+a{color:var(--cy)}
+h1,h2,h3{font-family:Orbitron,sans-serif;line-height:1.08;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+canvas#fx{position:fixed;inset:0;z-index:-1;pointer-events:none}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(5,7,15,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:Orbitron;font-weight:800;font-size:15px;letter-spacing:.04em}
+.brand img{height:34px;background:#fff;border-radius:6px;padding:3px}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:var(--mute);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px}
+nav a:hover,nav a.on{color:var(--cy);background:rgba(0,229,255,.08);text-shadow:var(--glow)}
+@media(max-width:760px){nav{margin-left:0;width:100%;padding-bottom:6px}}
+
+/* hero */
+.hero{padding:56px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:99px;padding:6px 14px;color:var(--cy);font-size:14px;background:rgba(0,229,255,.06)}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:var(--glow);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.hero h1{font-size:clamp(34px,5.4vw,58px);margin:18px 0 12px;background:linear-gradient(90deg,#fff,var(--cy) 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:18px;color:var(--mute);max-width:56ch;margin:0 0 26px}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:520px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi div{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--panel);backdrop-filter:blur(6px)}
+.kpi b{display:block;font:800 26px Orbitron;color:var(--cy);text-shadow:var(--glow)}
+.kpi span{font-size:13px;color:var(--mute)}
+.holo{position:relative;aspect-ratio:4/3.3;perspective:1200px}
+.holo .card{position:absolute;border-radius:16px;overflow:hidden;border:1px solid rgba(0,229,255,.5);box-shadow:0 0 0 1px rgba(0,229,255,.15),0 20px 60px rgba(0,0,0,.6),var(--glow);transition:transform .5s}
+.holo .card img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.1) contrast(1.05)}
+.holo .card::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(0,229,255,.18)),repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 4px)}
+.holo .c1{inset:0 22% 26% 0;transform:rotateY(8deg)}
+.holo .c2{inset:34% 0 0 38%;transform:rotateY(-8deg);border-color:rgba(255,138,31,.6)}
+.holo .c3{width:34%;aspect-ratio:1;right:2%;top:2%;transform:rotateY(-12deg)}
+.holo:hover .c1{transform:rotateY(0) translateY(-6px)}.holo:hover .c2{transform:rotateY(0) translateY(6px)}
+.holo .scan{position:absolute;left:0;right:0;height:2px;background:var(--cy);box-shadow:var(--glow);top:0;animation:scan 4s linear infinite;opacity:.7;pointer-events:none}
+@keyframes scan{to{top:100%}}
+
+/* sections */
+section{padding:56px 0}
+.sh{display:flex;align-items:center;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.num{font:800 22px Orbitron;color:var(--bg);background:linear-gradient(135deg,var(--cy),#4d8bff);padding:8px 14px;border-radius:10px;box-shadow:var(--glow)}
+.sh h2{font-size:clamp(22px,3.2vw,34px)}
+.sh p{flex-basis:100%;color:var(--mute);margin:0}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.g3,.g2{grid-template-columns:minmax(0,1fr)}}
+.pan{border:1px solid var(--line);border-radius:18px;background:var(--panel);backdrop-filter:blur(8px);padding:22px;position:relative;overflow:hidden}
+.pan::before{content:"";position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(90deg,transparent,var(--cy),transparent)}
+.info{display:flex;gap:14px;align-items:center}
+.ico{flex:none;width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(0,229,255,.1);border:1px solid var(--line);color:var(--cy)}
+.ico svg{width:24px;height:24px}
+.info small{display:block;color:var(--mute);font-size:13px}
+.info strong{font-size:18px}
+h3{font-size:18px;margin-bottom:10px;color:#fff}
+ul.dot{list-style:none;padding:0;margin:0}
+ul.dot li{padding:6px 0 6px 20px;position:relative}
+ul.dot li::before{content:"";position:absolute;left:2px;top:15px;width:8px;height:8px;border-radius:2px;background:var(--cy);box-shadow:var(--glow);transform:rotate(45deg)}
+.or ul.dot li::before{background:var(--or);box-shadow:0 0 12px rgba(255,138,31,.6)}
+.chip{display:inline-block;font-size:13px;padding:3px 10px;border-radius:99px;border:1px solid var(--line);color:var(--cy);margin-bottom:10px}
+.or .chip{color:var(--or);border-color:rgba(255,138,31,.4)}
+.todo{display:inline-block;border:1px dashed var(--or);color:var(--or);border-radius:8px;padding:2px 8px;font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--cy);color:var(--cy);text-decoration:none;font-weight:700;background:rgba(0,229,255,.06);transition:.2s}
+.btn:hover{background:var(--cy);color:var(--bg);box-shadow:var(--glow)}
+.btn.o{border-color:var(--or);color:var(--or);background:rgba(255,138,31,.06)}.btn.o:hover{background:var(--or);color:var(--bg)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+
+/* activities */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:18px}
+.tabs button{flex:none;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--mute);font:500 15px "Exo 2";cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--bg);background:var(--cy);border-color:var(--cy);box-shadow:var(--glow);font-weight:700}
+.tabs button:focus-visible,.btn:focus-visible,nav a:focus-visible,.gal button:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.act{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:22px}
+@media(max-width:820px){.act{grid-template-columns:minmax(0,1fr)}}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.gal button{padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:zoom-in;background:#000;aspect-ratio:4/3;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s,filter .4s;filter:saturate(.9)}
+.gal button:hover img{transform:scale(1.07);filter:saturate(1.2)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 6px;font-size:13px;text-align:left;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.sub{color:var(--mute);margin:0 0 12px}
+
+/* table */
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:12px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 13px Orbitron;color:var(--cy);letter-spacing:.03em}
+td:first-child{color:var(--cy);font-family:Orbitron;font-size:13px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font:500 13px "Exo 2"}}
+
+/* tatacara */
+.tc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start}
+
+/* footer */
+footer{border-top:1px solid var(--line);margin-top:40px;padding:40px 0 30px;background:rgba(5,7,15,.6)}
+footer .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer small{color:var(--mute)}
+.logos{display:flex;gap:12px;align-items:center}
+.logos img{height:48px;background:#fff;border-radius:8px;padding:4px}
+
+/* lightbox */
+dialog{border:1px solid var(--cy);border-radius:16px;padding:0;background:#000;max-width:min(94vw,1100px);box-shadow:var(--glow);color:var(--ink)}
+dialog::backdrop{background:rgba(2,4,10,.88);backdrop-filter:blur(6px)}
+dialog img{display:block;max-width:100%;max-height:80vh;margin:auto}
+dialog .bar{display:flex;gap:8px;align-items:center;padding:10px;justify-content:space-between}
+dialog button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:18px;cursor:pointer}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}canvas#fx{display:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+
+<header>
+ <div class="wrap">
+  <a class="brand" href="#utama"><img src="img/image2.png" alt="Kolej Komuniti Sabak Bernam">MM KKSB</a>
+  <nav id="nav">
+   <a href="#maklumat">Maklumat Asas</a>
+   <a href="#aktiviti">Penggunaan &amp; Aktiviti</a>
+   <a href="#tatacara">Tatacara</a>
+   <a href="#platform">Penyebarluasan</a>
+   <a href="#hubungi">Hubungi</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="utama">
+ <div class="wrap">
+  <div>
+   <span class="tag"><i></i>Laporan Ruang Pembelajaran Termaju POLYCC · 2026</span>
+   <h1>Maker Market KKSB</h1>
+   <p class="lead">Ruang pembuat (makerspace) Kolej Komuniti Sabak Bernam untuk inovasi, latihan dan keusahawanan. Di sini idea direka, diprototaip dan dihasilkan menggunakan pemotong laser, pencetak 3D, pencetak UV dan peralatan pertukangan.</p>
+   <div class="kpi">
+    <div><b>20</b><span>kapasiti pelajar</span></div>
+    <div><b>2023</b><span>mula beroperasi</span></div>
+    <div><b>2</b><span>aras · Blok B</span></div>
+    <div><b>8</b><span>zon fasiliti</span></div>
+   </div>
+  </div>
+  <div class="holo" aria-hidden="true">
+   <div class="card c1"><img src="img/image20.jpg" alt=""></div>
+   <div class="card c2"><img src="img/image13.jpg" alt=""></div>
+   <div class="card c3"><img src="img/image48.jpg" alt=""></div>
+   <div class="scan"></div>
+  </div>
+ </div>
+</section>
+
+<section id="maklumat">
+ <div class="wrap">
+  <div class="sh rv"><span class="num">01</span><h2>Maklumat asas</h2><p>Profil ruang pembelajaran bagi tempoh laporan 2026.</p></div>
+  <div class="grid g3 rv" id="profil"></div>
+  <div class="grid g2 rv" style="margin-top:16px">
+   <div class="pan"><span class="chip">Aras bawah</span><h3>MM aras bawah</h3><ul class="dot"><li>Ruang pertukangan</li><li>Ruang elektrik &amp; elektronik</li><li>Ruang penghasilan prototaip (pemotong laser / laser engraver)</li></ul></div>
+   <div class="pan or"><span class="chip">Aras atas</span><h3>MM aras atas</h3><ul class="dot"><li>Ruang perbincangan</li><li>Ruang ICT</li><li>Ruang jahitan</li><li>Ruang penghasilan prototaip (pencetak 3D, pencetak UV)</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="aktiviti">
+ <div class="wrap">
+  <div class="sh rv"><span class="num">02</span><h2>Kaedah penggunaan &amp; rekod aktiviti</h2><p>Maker Market digunakan secara berjadual dan secara berkala sepanjang 2026.</p></div>
+  <div class="grid g2 rv">
+   <div class="pan">
+    <span class="chip">Kaedah 1</span><h3>Kelas PdP berjadual</h3>
+    <p class="sub">Jadual waktu penggunaan ruang sepanjang tempoh laporan.</p>
+    <p>Rujukan / pautan jadual waktu: <span class="todo">Perlu diisi: pautan jadual waktu</span></p>
+   </div>
+   <div class="pan or">
+    <span class="chip">Kaedah 2</span><h3>Penggunaan secara berkala</h3>
+    <p class="sub">Aktiviti di luar jadual dikategorikan kepada lima jenis:</p>
+    <ul class="dot" id="katlist"></ul>
+    <div class="row"><a class="btn o" href="https://sites.google.com/view/mm-kksb/kalendar" target="_blank" rel="noopener">Kalendar aktiviti MM KKSB</a></div>
+   </div>
+  </div>
+
+  <div class="pan rv" style="margin-top:16px">
+   <h3>Galeri aktiviti 2026</h3>
+   <div class="tabs" role="tablist" id="tabs"></div>
+   <div id="panel"></div>
+  </div>
+
+  <div class="pan rv" style="margin-top:16px">
+   <h3>Rekod aktiviti (Kaedah 2)</h3>
+   <p class="sub">Tarikh dan bilangan peserta yang bertanda <span class="todo">Perlu diisi</span> perlu dilengkapkan oleh pihak MM KKSB.</p>
+   <div class="scroll"><table class="stack" id="rekod"><thead><tr><th>Bil</th><th>Tarikh</th><th>Nama aktiviti</th><th>Bil. peserta</th><th>Ringkasan aktiviti</th></tr></thead><tbody></tbody></table></div>
+  </div>
+ </div>
+</section>
+
+<section id="tatacara">
+ <div class="wrap">
+  <div class="sh rv"><span class="num">03</span><h2>Tatacara penggunaan &amp; penyelenggaraan</h2><p>Status dokumen rujukan dan pihak yang bertanggungjawab.</p></div>
+  <div class="grid g3 rv" id="tc"></div>
+  <div class="pan rv" style="margin-top:16px">
+   <h3>Tempahan ruang dan fasiliti</h3>
+   <p class="sub">Tempahan dibuat melalui borang dalam talian. Tempahan oleh pelajar KKSB mestilah melalui pensyarah atau penyelia sahaja. Waktu operasi: Isnin hingga Jumaat, 9.00 pagi hingga 5.00 petang.</p>
+   <div class="row">
+    <a class="btn" href="https://forms.gle/2iNsfNpXsAsJ7k31A" target="_blank" rel="noopener">Borang tempahan staf KKSB</a>
+    <a class="btn o" href="https://forms.gle/vrBZTG8RNegpBHQf8" target="_blank" rel="noopener">Borang tempahan pelajar KKSB</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="platform">
+ <div class="wrap">
+  <div class="sh rv"><span class="num">04</span><h2>Platform penyebarluasan aktiviti</h2><p>Saluran yang digunakan untuk berkongsi aktiviti Maker Market.</p></div>
+  <div class="grid g3 rv" id="plat"></div>
+ </div>
+</section>
+</main>
+
+<footer id="hubungi">
+ <div class="wrap grid">
+  <div><div class="logos"><img src="img/image2.png" alt="Kolej Komuniti Sabak Bernam"><img src="img/image1.png" alt="POLYCC Maker Market"></div><p><small>Maker Market Kolej Komuniti Sabak Bernam · Laporan Ruang Pembelajaran Termaju 2026</small></p></div>
+  <div><h3>Alamat</h3><p>Kolej Komuniti Sabak Bernam<br>Jalan Raja Chulan<br>45200 Sabak Bernam, Selangor</p></div>
+  <div><h3>Hubungi</h3><p>Telefon: <a href="tel:+60332163235">03-3216 3235</a><br>E-mel: <a href="mailto:mmkksabak@gmail.com">mmkksabak@gmail.com</a><br>Isnin hingga Jumaat, 9.00 pg – 5.00 ptg</p></div>
+ </div>
+</footer>
+
+<dialog id="lb" aria-label="Paparan gambar">
+ <div class="bar"><button id="lbp" aria-label="Sebelum">‹</button><span id="lbc"></span><span><button id="lbn" aria-label="Seterusnya">›</button> <button id="lbx" aria-label="Tutup">✕</button></span></div>
+ <img id="lbi" alt="">
+</dialog>
+
+<script>
+{
+const I = s => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${s}</svg>`;
+const ic = {
+ inst: I('<path d="M3 10l9-6 9 6M5 10v9M19 10v9M9 10v9M15 10v9M3 21h18"/>'),
+ room: I('<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>'),
+ pin:  I('<path d="M12 21s-7-6.2-7-11a7 7 0 1114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'),
+ cal:  I('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'),
+ ppl:  I('<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c2.8 0 5 2.2 5 5"/>'),
+ chk:  I('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/>'),
+ doc:  I('<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>'),
+ user: I('<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/>'),
+ gear: I('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/>'),
+ web:  I('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/>'),
+ mega: I('<path d="M3 11v2a1 1 0 001 1h2l5 4V6L6 10H4a1 1 0 00-1 1zM15 9a3 3 0 010 6M18 6a7 7 0 010 12"/>'),
+ chat: I('<path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/>')
+};
+const todo = t => `<span class="todo">Perlu diisi: ${t}</span>`;
+
+const profil = [
+ ['inst','Nama institusi','Kolej Komuniti Sabak Bernam'],
+ ['room','Nama dan jenis ruang','Maker Market (makerspace)'],
+ ['pin','Lokasi','Blok B, aras atas dan bawah'],
+ ['cal','Tempoh laporan','2026'],
+ ['ppl','Kapasiti','20 pelajar'],
+ ['chk','Tahun mula beroperasi','2023']
+];
+document.getElementById('profil').innerHTML = profil.map(([i,k,v])=>`<div class="pan info"><span class="ico">${ic[i]}</span><div><small>${k}</small><strong>${v}</strong></div></div>`).join('');
+
+const im = (n, c='') => ({src:`img/image${n}.jpg`, cap:c});
+const kat = [
+ {id:'kursus', nama:'Kursus / bengkel', desc:'Kursus pendek untuk komuniti dan pelajar, bengkel kreatif serta bengkel dalaman penghasilan cenderamata dan prop.',
+  sub:[
+   ['Kursus pendek: DIY Alphabet Keychain',[im(3),im(4),im(5)]],
+   ['Kursus pendek: Easy Animated Poster',[im(6)]],
+   ['Kursus Akaun Amanah: Bengkel Kreatif Plaster Art',[im(7),im(8),im(9),im(10),im(11),im(12)]],
+   ['Bengkel dalaman: penghasilan cenderamata dan prop',[im(13,'Cenderamata Jom Masuk U XPLOR PolyCC Zon Selangor'),im(14,'Cenderamata Program Puspanita JPPKK'),im(15,'Cenderamata Hari Belia Negara 2026 peringkat Negeri Selangor'),im(16,'Papan kenyataan dan deko surau, Jejak TVET Star @ Kuala Selangor 2026'),im(17,'Prop reruai POLYCC, Festival Budaya Malaysia 2026')]]
+  ]},
+ {id:'lawatan', nama:'Lawatan', desc:'Pelawat MM KKSB 2026: KSU KPT, KP JPPKK, politeknik dan kolej komuniti, sekolah dan agensi kerajaan sekitar Sabak Bernam, serta komuniti setempat.',
+  sub:[['Pelawat MM KKSB 2026',[im(18),im(19),im(20),im(21)]]]},
+ {id:'cenderamata', nama:'Cenderamata dalaman', desc:'Penghasilan cenderamata, plak dan hadiah untuk program dan majlis dalaman KKSB menggunakan pemotong laser dan pencetak UV.',
+  sub:[['Cenderamata dalaman',[30,31,32,33,22,23,24,25,26,27,28,29].map(n=>im(n))]]},
+ {id:'inkubator', nama:'Inkubator keusahawanan', desc:'Produk hasil program inkubator keusahawanan: plak penghargaan, bingkai ukiran laser, stand telefon dan trofi tempahan.',
+  sub:[['Produk inkubator',[42,43,44,45,34,35,36,37,38,39,40,41].map(n=>im(n))]]},
+ {id:'inovasi', nama:'Produk inovasi', desc:'Produk inovasi yang dibangunkan di MM KKSB.',
+  sub:[
+   ['Phone Timer Box (KKSB)',[im(47),im(48)]],
+   ['Fun Algebra (KKSB)',[im(49),im(52),im(51)]],
+   ['EZ Belah Plaket (KKSB)',[im(50),im(53,'Sijil pemberitahuan hak cipta')]]
+  ]}
+];
+document.getElementById('katlist').innerHTML = kat.map(k=>`<li>${k.nama}</li>`).join('');
+
+let all = [];
+kat.forEach(k=>k.sub.forEach(([t,ims])=>ims.forEach(x=>{x.cap = x.cap || t; x.i = all.length; all.push(x);})));
+
+const tabs = document.getElementById('tabs'), panel = document.getElementById('panel');
+tabs.innerHTML = kat.map((k,i)=>`<button role="tab" id="t-${k.id}" aria-selected="${i==0}" data-i="${i}">${k.nama}</button>`).join('');
+function show(i){
+ const k = kat[i];
+ tabs.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected', j==i));
+ panel.innerHTML = `<div class="act"><div><p>${k.desc}</p>${k.sub.length>1?'<ul class="dot">'+k.sub.map(s=>`<li>${s[0]}</li>`).join('')+'</ul>':''}</div><div class="gal">${
+  k.sub.flatMap(s=>s[1]).map(x=>`<button data-g="${x.i}" aria-label="Besarkan: ${x.cap}"><img loading="lazy" src="${x.src}" alt="${x.cap}"><figcaption>${x.cap}</figcaption></button>`).join('')}</div></div>`;
+}
+tabs.addEventListener('click', e=>{const b=e.target.closest('button'); if(b) show(+b.dataset.i)});
+tabs.addEventListener('keydown', e=>{
+ const cur = [...tabs.children].findIndex(b=>b.getAttribute('aria-selected')=='true');
+ if(e.key=='ArrowRight'||e.key=='ArrowLeft'){const n=(cur+(e.key=='ArrowRight'?1:-1)+kat.length)%kat.length; show(n); tabs.children[n].focus(); tabs.children[n].scrollIntoView({block:'nearest',inline:'nearest'});}
+});
+show(0);
+
+const lb = document.getElementById('lb'), lbi = document.getElementById('lbi'), lbc = document.getElementById('lbc');
+let cur = 0;
+const open = i => { cur = (i+all.length)%all.length; lbi.src = all[cur].src; lbi.alt = all[cur].cap; lbc.textContent = all[cur].cap; if(!lb.open) lb.showModal(); };
+panel.addEventListener('click', e=>{const b=e.target.closest('[data-g]'); if(b) open(+b.dataset.g)});
+document.getElementById('lbp').onclick = ()=>open(cur-1);
+document.getElementById('lbn').onclick = ()=>open(cur+1);
+document.getElementById('lbx').onclick = ()=>lb.close();
+lb.addEventListener('click', e=>{ if(e.target===lb) lb.close() });
+lb.addEventListener('keydown', e=>{ if(e.key=='ArrowLeft') open(cur-1); if(e.key=='ArrowRight') open(cur+1); });
+
+const rekod = [
+ ['Kursus pendek: DIY Alphabet Keychain','Kursus pendek menghasilkan rantai kunci huruf menggunakan pemotong laser.'],
+ ['Kursus pendek: Easy Animated Poster','Kursus pendek reka bentuk poster beranimasi menggunakan komputer.'],
+ ['Kursus Akaun Amanah: Bengkel Kreatif Plaster Art','Bengkel seni plaster untuk kanak-kanak sekolah.'],
+ ['Penghasilan cenderamata KKSB','Penghasilan cenderamata untuk kegunaan rasmi KKSB.'],
+ ['Cenderamata Jom Masuk U XPLOR PolyCC Zon Selangor','Penghasilan cenderamata program.'],
+ ['Cenderamata Program Puspanita JPPKK','Penghasilan cenderamata program.'],
+ ['Cenderamata Hari Belia Negara 2026 peringkat Negeri Selangor','Penghasilan cenderamata program.'],
+ ['Penghasilan Robot Sumo KKSB, FIRA 2026','Pembinaan robot sumo untuk pertandingan FIRA 2026.'],
+ ['Prop reruai POLYCC, Festival Budaya Malaysia 2026','Penghasilan prop reruai pameran.'],
+ ['Papan kenyataan dan deko surau, Program Jejak TVET Star @ Kuala Selangor 2026','Penghasilan papan kenyataan dan hiasan dalaman surau.'],
+ ['Lawatan ke MM KKSB','Lawatan oleh KSU KPT, KP JPPKK, politeknik, kolej komuniti, sekolah, agensi dan komuniti setempat.'],
+ ['Program inkubator keusahawanan','Penghasilan produk tempahan oleh peserta inkubator.'],
+ ['Pembangunan produk inovasi','Phone Timer Box, Fun Algebra dan EZ Belah Plaket.']
+];
+document.querySelector('#rekod tbody').innerHTML = rekod.map(([n,r],i)=>`<tr><td>${i+1}</td><td>${todo('tarikh')}</td><td>${n}</td><td>${todo('bilangan')}</td><td>${r}</td></tr>`).join('');
+
+const tc = [
+ ['doc','Tatacara / SOP / panduan penggunaan ruang', todo('status dan pautan dokumen SOP')],
+ ['user','Pegawai atau unit bertanggungjawab', todo('nama pegawai atau unit')],
+ ['gear','Tatacara pengurusan penyelenggaraan', todo('status dan pautan dokumen penyelenggaraan')]
+];
+document.getElementById('tc').innerHTML = tc.map(([i,t,v])=>`<div class="pan tc"><span class="ico">${ic[i]}</span><div><h3>${t}</h3><p style="margin:0">${v}</p></div></div>`).join('');
+
+const plat = [
+ ['web','Portal institusi','Laman rasmi Maker Market KKSB dan portal M@kerSabak.',[['Laman MM KKSB','https://sites.google.com/view/mm-kksb/utama'],['Portal M@kerSabak','https://sites.google.com/view/maker-sabak/main']]],
+ ['mega','Media sosial rasmi', todo('nama dan pautan akaun media sosial'),[]],
+ ['chat','Saluran komunikasi dalaman','E-mel rasmi mmkksabak@gmail.com. '+todo('kumpulan WhatsApp / Telegram / hebahan dalaman'),[]]
+];
+document.getElementById('plat').innerHTML = plat.map(([i,t,v,l])=>`<div class="pan"><span class="ico" style="margin-bottom:14px">${ic[i]}</span><h3>${t}</h3><p style="margin:0">${v}</p>${l.length?'<div class="row">'+l.map(([a,h])=>`<a class="btn" href="${h}" target="_blank" rel="noopener">${a}</a>`).join('')+'</div>':''}</div>`).join('');
+
+/* reveal + nav highlight */
+const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const links = [...document.querySelectorAll('#nav a')];
+const so = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting) links.forEach(a=>a.classList.toggle('on', a.hash=='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id],footer[id]').forEach(s=>so.observe(s));
+
+/* particle network background */
+const cv = document.getElementById('fx'), cx = cv.getContext('2d');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ let W,H,P=[];
+ const size = ()=>{W=cv.width=innerWidth;H=cv.height=innerHeight;P=Array.from({length:Math.min(70,Math.floor(W*H/18000))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3}))};
+ addEventListener('resize', size); size();
+ const step = ()=>{
+  cx.clearRect(0,0,W,H);
+  for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;}
+  for(let i=0;i<P.length;i++){const a=P[i];cx.fillStyle='rgba(0,229,255,.7)';cx.fillRect(a.x-1,a.y-1,2,2);
+   for(let j=i+1;j<P.length;j++){const b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){cx.strokeStyle=`rgba(0,229,255,${.18*(1-d/130)})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke();}}}
+  requestAnimationFrame(step);
+ };
+ step();
+}
+}
+</script>
+</body>
+</html>
