@@ -112,6 +112,7 @@ th{font:600 13px Orbitron;color:var(--cy);letter-spacing:.03em}
 td:first-child{color:var(--cy);font-family:Orbitron;font-size:13px}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font:500 13px "Exo 2"}}
 
+.jadual td:first-child{font:600 14px Orbitron;width:7.5em}.jadual tr:hover td{background:rgba(0,229,255,.05)}
 /* tatacara */
 .tc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start}
 
@@ -191,8 +192,16 @@ dialog button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid
   <div class="grid g2 rv">
    <div class="pan">
     <span class="chip">Kaedah 1</span><h3>Kelas PdP berjadual</h3>
-    <p class="sub">Jadual waktu penggunaan ruang sepanjang tempoh laporan.</p>
-    <p>Rujukan / pautan jadual waktu: <span class="todo">Perlu diisi: pautan jadual waktu</span></p>
+    <p class="sub">Jadual penggunaan Maker Market KKSB 2026 mengikut unit.</p>
+    <table class="jadual"><thead><tr><th>Hari</th><th>Unit</th></tr></thead><tbody>
+     <tr><td>Isnin</td><td>Unit Diploma of Architectural Technology</td></tr>
+     <tr><td>Selasa</td><td>Unit Teknologi Elektrik</td></tr>
+     <tr><td>Rabu</td><td>Unit Teknologi Makanan</td></tr>
+     <tr><td>Khamis</td><td>Unit Fesyen dan Pakaian</td></tr>
+     <tr><td>Jumaat</td><td>Unit Pengajian Am</td></tr>
+    </tbody></table>
+    <p class="sub" style="margin-top:12px">Jadual ini tertakluk kepada penggunaan semasa dan aktiviti khas. Semua pengguna perlu membuat tempahan terlebih dahulu.</p>
+    <div class="row"><a class="btn" href="https://sites.google.com/view/mm-kksb/tempahan/tempahan-ruang" target="_blank" rel="noopener">Tempahan ruang MM KKSB</a></div>
    </div>
    <div class="pan or">
     <span class="chip">Kaedah 2</span><h3>Penggunaan secara berkala</h3>
