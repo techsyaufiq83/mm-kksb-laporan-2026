@@ -219,7 +219,7 @@ dialog button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid
 
   <div class="pan rv" style="margin-top:16px">
    <h3>Rekod aktiviti (Kaedah 2)</h3>
-   <p class="sub">Tarikh dan bilangan peserta yang bertanda <span class="todo">Perlu diisi</span> perlu dilengkapkan oleh pihak MM KKSB.</p>
+   <p class="sub">Senarai aktiviti Maker Market sepanjang 2026. Tanda – bermaksud tarikh atau bilangan peserta tiada dalam rekod.</p>
    <div class="scroll"><table class="stack" id="rekod"><thead><tr><th>Bil</th><th>Tarikh</th><th>Nama aktiviti</th><th>Bil. peserta</th><th>Ringkasan aktiviti</th></tr></thead><tbody></tbody></table></div>
   </div>
  </div>
@@ -352,12 +352,12 @@ const rekod = [
  ['Cenderamata Hari Belia Negara 2026 peringkat Negeri Selangor','Penghasilan cenderamata program.'],
  ['Penghasilan Robot Sumo KKSB, FIRA 2026','Pembinaan robot sumo untuk pertandingan FIRA 2026.'],
  ['Prop reruai POLYCC, Festival Budaya Malaysia 2026','Penghasilan prop reruai pameran.'],
- ['Papan kenyataan dan deko surau, Program Jejak TVET Star @ Kuala Selangor 2026','Penghasilan papan kenyataan dan hiasan dalaman surau.'],
+ ['Papan kenyataan dan deko surau, Program Jejak TVET Star @ Kuala Selangor 2026','Penghasilan papan kenyataan dan hiasan dalaman surau.','25–29 Okt 2026'],
  ['Lawatan ke MM KKSB','Lawatan oleh KSU KPT, KP JPPKK, politeknik, kolej komuniti, sekolah, agensi dan komuniti setempat.'],
  ['Program inkubator keusahawanan','Penghasilan produk tempahan oleh peserta inkubator.'],
  ['Pembangunan produk inovasi','Phone Timer Box, Fun Algebra dan EZ Belah Plaket.']
 ];
-document.querySelector('#rekod tbody').innerHTML = rekod.map(([n,r],i)=>`<tr><td>${i+1}</td><td>${todo('tarikh')}</td><td>${n}</td><td>${todo('bilangan')}</td><td>${r}</td></tr>`).join('');
+document.querySelector('#rekod tbody').innerHTML = rekod.map(([n,r,d],i)=>`<tr><td>${i+1}</td><td>${d||'–'}</td><td>${n}</td><td>–</td><td>${r}</td></tr>`).join('');
 
 const tc = [
  ['doc','Tatacara / SOP / panduan penggunaan ruang', todo('status dan pautan dokumen SOP')],
