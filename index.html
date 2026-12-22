@@ -368,7 +368,7 @@ document.getElementById('tc').innerHTML = tc.map(([i,t,v])=>`<div class="pan tc"
 
 const plat = [
  ['web','Portal institusi','Laman rasmi Maker Market KKSB dan portal M@kerSabak.',[['Laman MM KKSB','https://sites.google.com/view/mm-kksb/utama'],['Portal M@kerSabak','https://sites.google.com/view/maker-sabak/main']]],
- ['mega','Media sosial rasmi', todo('nama dan pautan akaun media sosial'),[]],
+ ['mega','Media sosial rasmi','Aktiviti Maker Market dikongsi melalui akaun media sosial rasmi Kolej Komuniti Sabak Bernam.',[['Facebook KKSB','https://www.facebook.com/kksbs'],['Instagram KKSB','https://www.instagram.com/kksabakbernamofficial/']]],
  ['chat','Saluran komunikasi dalaman','E-mel rasmi mmkksabak@gmail.com. '+todo('kumpulan WhatsApp / Telegram / hebahan dalaman'),[]]
 ];
 document.getElementById('plat').innerHTML = plat.map(([i,t,v,l])=>`<div class="pan"><span class="ico" style="margin-bottom:14px">${ic[i]}</span><h3>${t}</h3><p style="margin:0">${v}</p>${l.length?'<div class="row">'+l.map(([a,h])=>`<a class="btn" href="${h}" target="_blank" rel="noopener">${a}</a>`).join('')+'</div>':''}</div>`).join('');
